@@ -1,0 +1,70 @@
+# Phoneport
+
+> Phoneport is a free, open-source scrcpy GUI for Windows, macOS and Linux that mirrors your Android phone to your PC and lets you control it with keyboard and mouse.
+
+Phoneport puts the scrcpy engine behind a desktop app. It mirrors the phone screen in real time at about 35 ms over USB and 1080p at up to 120 fps with hardware decoding, forwards audio on Android 11 and newer, and turns command-line flags into presets, buttons and shortcuts.
+
+It is for anyone who wants to use an Android phone from a computer: people mirroring a phone to a laptop, mobile gamers who want keyboard and mouse, developers and QA testers working with several devices, and presenters showing an app on a projector or in a call.
+
+Phoneport talks to the phone over adb, the same channel Android Studio uses. Nothing is installed from the Play Store: the scrcpy server is copied to a temporary folder when you connect and removed when the session ends. No root, no account, no telemetry; nothing is uploaded and it works offline. Wireless connections use Android's encrypted wireless debugging.
+
+What it does not do: it does not need root, does not install an app on the phone, does not modify games (key mapping sends ordinary touch events) and does not add a watermark, time limit or paid tier. Phoneport is an independent project, not affiliated with or endorsed by Genymobile.
+
+## Key facts
+
+- Price: free; no watermark, no time limit, no paid tier
+- License: MIT; bundles the unmodified scrcpy 3.1 server (Apache-2.0, licence included in every release)
+- Platforms: Windows 10/11 (x64, ARM64), macOS 12+ (Apple Silicon and Intel), Linux (x86_64, arm64)
+- Phone: Android 5.0 (API 21) or newer with USB debugging enabled; no root
+- Install: installer .exe, portable .zip, winget `Phoneport.Phoneport`, Scoop extras, Homebrew cask `phoneport`, AppImage, .deb, Flathub `app.phoneport.Phoneport`
+- Offline/privacy: runs on your computer over adb; nothing uploaded, no account, no telemetry
+- Bundled: adb (platform-tools 35) and the scrcpy server; an existing adb on PATH can be used instead
+- Latency: about 30–40 ms over USB (Low latency preset), 40–60 ms over 5 GHz Wi-Fi
+- Feature minimums: audio forwarding and QR pairing Android 11, virtual display Android 10, camera as webcam Android 12
+- Version: 1.0.0; releases are signed and ship with SHA-256 checksums
+- Built with: scrcpy 3.1 server, Rust core, Tauri 2, React, FFmpeg decoding, adb platform-tools 35
+
+## Features
+
+- Low-latency mirroring with full mouse and keyboard control, two-way copy and paste
+- Floating dock: Home, Back, Recents, volume, rotate, screenshot, each with a shortcut (Alt + H, Alt + B …)
+- Audio forwarding from the phone (Playback or Microphone source) on Android 11+
+- Wireless pairing by QR code or six-digit pairing code; remembered devices reconnect on their own
+- Drag and drop an APK to install it, or any file to copy it to Download
+- Game key mapping: WASD to joystick, Space to jump, mouse to aim; one profile per game
+- Several devices at once, each with its own preset and connection; "Type on all"
+- Screen recording with audio to MP4 or MKV (Alt + Shift + R); full-resolution screenshots
+- Phone camera as a virtual webcam ("Phoneport Camera") for OBS, Zoom, Google Meet, Teams and Discord
+- Virtual display on the phone for running apps while the phone screen stays free
+- Presets (Low latency, Balanced, Quality) or manual codec (H.264, H.265, AV1), bitrate, frame rate
+- Screen off while mirroring, stay awake, clipboard sync, always on top, full screen
+- Physical gamepad pass-through on Android 11+
+
+## Common questions
+
+- Is Phoneport safe? — Yes. It runs on your computer and talks to the phone over adb; nothing is uploaded, there is no account or telemetry, and every release is signed.
+- Does it need root? — No. Every feature works on a stock phone with USB debugging turned on.
+- Do I need to install an app on the phone? — No. The scrcpy server is pushed to a temporary folder over adb and removed afterwards.
+- How much latency is there? — About 30–40 ms over USB and 40–60 ms over 5 GHz Wi-Fi.
+- Wi-Fi or USB: which should I use? — USB for the lowest latency and highest bitrate (and charging); Wi-Fi for freedom of movement.
+- Does it forward audio? — Yes, on Android 11 and newer; on Android 10 and older the audio stays on the phone.
+- How do I enable USB debugging? — Settings → About phone → tap Build number seven times, then Settings → System → Developer options → USB debugging.
+- Samsung phone not detected? — On One UI 6 and newer, turn off Auto Blocker in Security and privacy, and set USB to Transferring files.
+- Xiaomi, Redmi, POCO: clicks and typing do nothing? — Also turn on "USB debugging (Security settings)" in Developer options.
+- Can I play games with keyboard and mouse? Can I get banned? — Yes, with the Keymap screen; it sends ordinary touch events and does not modify the game, but some competitive games forbid input mapping in their terms.
+- Can I use my phone as a webcam? — Yes, on Android 12 and newer; pick "Phoneport Camera" in your video app (v4l2loopback on Linux).
+- Is Phoneport a free Vysor alternative? — Yes. It covers mirroring, control, wireless and file drop with full resolution, high frame rate and audio for free, without an app on the phone.
+
+## Alternatives it is compared with
+
+- scrcpy (command line), Vysor, AirDroid Cast, ApowerMirror, Phone Link, QtScrcpy (comparison table in the README)
+
+## Links
+
+- [README](https://github.com/manemaidinferno/phoneport-scrcpy-gui#readme): full documentation, comparison table and FAQ
+- [Download](https://github.com/manemaidinferno/phoneport-scrcpy-gui/releases/latest): latest signed release for Windows, macOS and Linux
+- [README (Spanish)](https://github.com/manemaidinferno/phoneport-scrcpy-gui/blob/main/README.es.md): Spanish translation
+- [README (Arabic)](https://github.com/manemaidinferno/phoneport-scrcpy-gui/blob/main/README.ar.md): Arabic translation
+- [README (Hindi)](https://github.com/manemaidinferno/phoneport-scrcpy-gui/blob/main/README.hi.md): Hindi translation
+- [README (Simplified Chinese)](https://github.com/manemaidinferno/phoneport-scrcpy-gui/blob/main/README.zh-CN.md): Simplified Chinese translation
+- [README (Thai)](https://github.com/manemaidinferno/phoneport-scrcpy-gui/blob/main/README.th.md): Thai translation
