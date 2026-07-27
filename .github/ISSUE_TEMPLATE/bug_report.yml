@@ -1,0 +1,55 @@
+name: Bug report
+description: Something is not working in Phoneport
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please search [existing issues](https://github.com/manemaidinferno/phoneport-scrcpy-gui/issues) and the [FAQ](https://github.com/manemaidinferno/phoneport-scrcpy-gui#faq) first.
+        Tip: *Settings → About → Copy diagnostics* fills most fields below (adb, scrcpy server and device info, no personal data).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Pair Galaxy S24 by QR  2. Mirror starts  3. Clicks do nothing after rotating the phone"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Mirroring / video, "Control (mouse, keyboard, clipboard)", Audio, Wireless pairing / Wi-Fi, Multi-device / type on all, Game keymap, File drop / APK install, Recording / screenshots, Camera as webcam / virtual display, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Computer OS
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Phoneport version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model and Android version
+      placeholder: "Pixel 8 Pro · Android 15  /  Redmi Note 13 · HyperOS 1.0 (Android 14)"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Connection, preset and stats shown in the app
+      placeholder: "USB 3.2 · Low latency · H.265 8 Mbps · 120 fps · 34 ms"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / diagnostics
+      render: shell

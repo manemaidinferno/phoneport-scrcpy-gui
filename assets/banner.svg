@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">Phoneport — free scrcpy GUI: Android screen mirroring and control for Windows, macOS and Linux</title>
+  <desc id="d">Mirror and control your Android phone from a PC with keyboard and mouse. About 35 ms latency, up to 120 fps, wireless pairing by QR code, no root and nothing to install on the phone.</desc>
+  <style>
+    .prog{transform-box:fill-box;transform-origin:left center;animation:prog 8s linear infinite}
+    @keyframes prog{0%{transform:scaleX(.36)}100%{transform:scaleX(.62)}}
+    .tap{transform-box:fill-box;transform-origin:center;animation:tap 2.4s ease-out infinite}
+    @keyframes tap{0%{transform:scale(.7);opacity:.42}70%{transform:scale(1.5);opacity:0}100%{transform:scale(1.5);opacity:0}}
+    .sun{animation:sun 6s ease-in-out infinite alternate}
+    @keyframes sun{0%{transform:translateY(0)}100%{transform:translateY(7px)}}
+    .boat{animation:boat 6s ease-in-out infinite alternate}
+    @keyframes boat{0%{transform:translateX(0)}100%{transform:translateX(26px)}}
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="400" rx="28"/></clipPath>
+    <clipPath id="scr"><rect x="868" y="38" width="220" height="520" rx="31"/></clipPath>
+    <clipPath id="art"><rect x="882" y="100" width="192" height="164" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+  <rect width="1280" height="400" fill="#0b1120"/>
+
+  <g transform="translate(64 54)">
+    <rect width="38" height="38" rx="12" fill="#4f7dff"/>
+    <rect x="13" y="7" width="12" height="24" rx="3.6" fill="none" stroke="#fff" stroke-width="2.6"/>
+    <path d="M17.2 26.4h3.6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="52" y="27" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="#eef1f8" letter-spacing="-.5">Phoneport</text>
+  </g>
+  <text x="62" y="176" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="62" font-weight="800" fill="#eef1f8" letter-spacing="-2.2">Your Android,</text>
+  <text x="62" y="244" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="62" font-weight="800" fill="#eef1f8" letter-spacing="-2.2">on your PC.</text>
+  <text x="64" y="292" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="500" fill="#97a1bd" letter-spacing="-.2">Free scrcpy GUI for Windows, macOS and Linux.</text>
+  <g font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="700">
+    <rect x="64" y="322" width="176" height="38" rx="19" fill="#4f7dff"/><text x="152" y="346" text-anchor="middle" fill="#fff">Free and open source</text>
+    <rect x="250" y="322" width="150" height="38" rx="19" fill="#121a2e"/><text x="325" y="346" text-anchor="middle" fill="#eef1f8">Wireless pairing</text>
+    <rect x="410" y="322" width="168" height="38" rx="19" fill="#121a2e"/><text x="494" y="346" text-anchor="middle" fill="#eef1f8">Keyboard and mouse</text>
+    <rect x="588" y="322" width="92" height="38" rx="19" fill="#121a2e"/><text x="634" y="346" text-anchor="middle" fill="#eef1f8">No root</text>
+  </g>
+
+  <!-- floating device chip + stats -->
+  <rect x="680" y="86" width="156" height="40" rx="20" fill="#4f7dff"/>
+  <g transform="translate(696.0 98.0) scale(0.667)" fill="none" stroke="#ffffff" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></g>
+  <text x="720" y="111" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">Pixel 8 Pro</text>
+  <text x="806" y="111" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="600" fill="#dfe6ff" text-anchor="middle" dx="8">USB</text>
+  <rect x="664" y="262" width="172" height="40" rx="20" fill="#121a2e"/>
+  <g transform="translate(680.0 274.0) scale(0.667)" fill="none" stroke="#97a1bd" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></g>
+  <text x="704" y="287" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#eef1f8">120 fps · 34 ms</text>
+
+  <!-- mirrored phone -->
+  <rect x="860" y="30" width="236" height="536" rx="38" fill="#05070d"/>
+  <g clip-path="url(#scr)">
+    <rect x="868" y="38" width="220" height="520" fill="#f5eee3"/>
+    <text x="888" y="63" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#221e2b">14:27</text>
+    <circle cx="978" cy="57" r="4.5" fill="#05070d"/>
+    <rect x="1050" y="55" width="16" height="7" rx="2" fill="#221e2b"/>
+    <text x="978" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="600" fill="#7b7266">Playing from</text>
+    <text x="978" y="96" text-anchor="middle" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#221e2b">Sunday drive</text>
+    <g clip-path="url(#art)">
+      <rect x="882" y="100" width="192" height="164" fill="#e07a5f"/>
+      <circle class="sun" cx="1000" cy="158" r="36" fill="#f0be55"/>
+      <path d="M882 202 Q930 172 980 194 T1074 186 V264 H882z" fill="#5e4e78"/>
+      <path d="M882 220 Q938 198 994 216 T1074 212 V264 H882z" fill="#86a77a"/>
+      <rect x="882" y="232" width="192" height="32" fill="#7fa3c8"/>
+      <rect x="980" y="240" width="36" height="3" rx="1.5" fill="#f0be55"/>
+      <rect x="896" y="252" width="44" height="3" rx="1.5" fill="#f5eee3" opacity=".7"/>
+      <g class="boat"><path d="M912 235 h32 l-5 7 h-22z" fill="#221e2b"/><rect x="921" y="226" width="13" height="7" rx="1.5" fill="#f5eee3"/></g>
+    </g>
+    <text x="884" y="290" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="800" fill="#221e2b" letter-spacing="-.3">Golden Hour Ferry</text>
+    <text x="884" y="306" font-family="'Plus Jakarta Sans',Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="600" fill="#7b7266">Juniper Coast · Low Tide</text>
+    <path d="M1065 296 c0 0 -9 -5.5 -9 -12 a5 5 0 0 1 9 -3 a5 5 0 0 1 9 3 c0 6.5 -9 12 -9 12z" fill="#e07a5f" transform="translate(-6 -6)"/>
+    <rect x="884" y="320" width="188" height="3.5" rx="1.75" fill="#ebe1d2"/>
+    <rect class="prog" x="884" y="320" width="188" height="3.5" rx="1.75" fill="#221e2b"/>
+    <circle class="tap" cx="978" cy="360" r="30" fill="#4f7dff"/>
+    <circle cx="978" cy="360" r="22" fill="#221e2b"/>
+    <rect x="971" y="352" width="4.5" height="16" rx="1.3" fill="#f5eee3"/><rect x="980.5" y="352" width="4.5" height="16" rx="1.3" fill="#f5eee3"/>
+    <path d="M939 354 l-10 6 l10 6z" fill="#221e2b"/><rect x="925" y="353" width="2.4" height="14" rx="1" fill="#221e2b"/>
+    <path d="M1017 354 l10 6 l-10 6z" fill="#221e2b"/><rect x="1028.6" y="353" width="2.4" height="14" rx="1" fill="#221e2b"/>
+    <rect x="876" y="398" width="204" height="70" rx="16" fill="#5e4e78"/>
+  </g>
+  <path d="M992 366 v11.5 l3.2 -3 l2.3 5 l2 -.9 l-2.2 -4.9 h4.6z" fill="#fff" stroke="#0b1120" stroke-width="1.1" stroke-linejoin="round"/>
+
+  <!-- control dock -->
+  <rect x="1112" y="64" width="56" height="300" rx="28" fill="#121a2e"/>
+  <circle cx="1140" cy="94" r="20" fill="#1a2440"/><g transform="translate(1132.0 86.0) scale(0.667)" fill="none" stroke="#eef1f8" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/></g>
+  <circle cx="1140" cy="144" r="20" fill="#1a2440"/><g transform="translate(1132.0 136.0) scale(0.667)" fill="none" stroke="#eef1f8" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></g>
+  <circle cx="1140" cy="194" r="20" fill="#1a2440"/><g transform="translate(1132.0 186.0) scale(0.667)" fill="none" stroke="#eef1f8" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3.5"/></g>
+  <circle cx="1140" cy="244" r="20" fill="#1a2440"/><g transform="translate(1132.0 236.0) scale(0.667)" fill="none" stroke="#eef1f8" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a7.5 7.5 0 0 1 0 11"/></g>
+  <circle cx="1140" cy="304" r="20" fill="#4f7dff"/><circle cx="1140" cy="304" r="6.5" fill="#fff"/>
+  </g>
+</svg>

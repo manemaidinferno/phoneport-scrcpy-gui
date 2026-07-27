@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an idea for Phoneport
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "When I test my app on four phones I want to…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+  - type: dropdown
+    id: who
+    attributes:
+      label: You mostly use Phoneport for
+      multiple: true
+      options: [Everyday mirroring and control, App development / QA, Mobile gaming with keyboard and mouse, Streaming / webcam, Presentations and support, Other]
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
