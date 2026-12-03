@@ -409,3 +409,7 @@ Android is a trademark of Google LLC. Other product names are trademarks of thei
 <sub>Keywords: scrcpy GUI · Android screen mirroring for PC · control Android from PC · mirror Android to Windows · free Vysor alternative · mirror phone to laptop without app · Android screen mirror no root · wireless Android mirroring · play mobile games on PC with keyboard · use phone as webcam</sub>
 
 </div>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
