@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Shared key-map profiles for popular games
 - Record and replay input on several devices
 
+## 1.1.0 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Wireless pairing survives a Wi-Fi reconnect
+- APK drag-and-drop installs split APKs correctly
+
 ## [1.0.0] — 2026-11-26
 
 First public release.
