@@ -52,7 +52,7 @@ Phoneport is a free, open-source scrcpy GUI for Windows, macOS and Linux that mi
 | Phone side | No root and no app to install: the scrcpy server is copied to a temporary folder and removed when the session ends |
 | Main features | ~35 ms mirroring at up to 120 fps · audio · wireless pairing by QR · drag-and-drop APK install · recording · game key mapping · phone as webcam · several devices at once |
 | Alternative to | Vysor, AirDroid Cast, ApowerMirror, Phone Link; a graphical front end for scrcpy |
-| Version | 1.1.0 (scrcpy 3.1 engine) |
+| Version | 1.2.0 (scrcpy 3.1 engine) |
 
 ---
 
@@ -186,12 +186,12 @@ Pick **Low latency**, **Balanced** or **Quality**, or set codec (H.264, H.265, A
 
 | OS | Package | Command / link |
 |---|---|---|
-| **Windows 10 / 11** (x64, ARM64) | Installer `.exe` · Portable `.zip` | [Phoneport-Setup-1.1.0-x64.exe](https://github.com/manemaidinferno/phoneport-scrcpy-gui/releases/latest) |
+| **Windows 10 / 11** (x64, ARM64) | Installer `.exe` · Portable `.zip` | [Phoneport-Setup-1.2.0-x64.exe](https://github.com/manemaidinferno/phoneport-scrcpy-gui/releases/latest) |
 | | winget | `winget install Phoneport.Phoneport` |
 | | Scoop | `scoop bucket add extras && scoop install phoneport` |
-| **macOS 12+** (Apple Silicon and Intel) | Universal `.dmg` | [Phoneport-1.1.0-universal.dmg](https://github.com/manemaidinferno/phoneport-scrcpy-gui/releases/latest) |
+| **macOS 12+** (Apple Silicon and Intel) | Universal `.dmg` | [Phoneport-1.2.0-universal.dmg](https://github.com/manemaidinferno/phoneport-scrcpy-gui/releases/latest) |
 | | Homebrew | `brew install --cask phoneport` |
-| **Linux** (x86_64, arm64) | AppImage · `.deb` · Flatpak | [Phoneport-1.1.0-x86_64.AppImage](https://github.com/manemaidinferno/phoneport-scrcpy-gui/releases/latest) · `flatpak install flathub app.phoneport.Phoneport` |
+| **Linux** (x86_64, arm64) | AppImage · `.deb` · Flatpak | [Phoneport-1.2.0-x86_64.AppImage](https://github.com/manemaidinferno/phoneport-scrcpy-gui/releases/latest) · `flatpak install flathub app.phoneport.Phoneport` |
 
 `adb` (platform-tools 35) and the scrcpy server are bundled. If you already have `adb` on your `PATH`, Phoneport can use it instead (*Settings → About*).
 
@@ -253,7 +253,7 @@ On Android 10 and older, connect once by USB and choose *Switch to Wi-Fi* in the
 
 **Looking for a free Vysor alternative?** Phoneport is a free, open-source alternative to Vysor, AirDroid Cast, ApowerMirror and Phone Link, and a graphical front end for scrcpy with the same speed.
 
-<sub>Comparison based on publicly available information as of v1.1.0. Trademarks belong to their owners. Found a mistake? [Open an issue](https://github.com/manemaidinferno/phoneport-scrcpy-gui/issues).</sub>
+<sub>Comparison based on publicly available information as of v1.2.0. Trademarks belong to their owners. Found a mistake? [Open an issue](https://github.com/manemaidinferno/phoneport-scrcpy-gui/issues).</sub>
 
 ## Use cases
 
