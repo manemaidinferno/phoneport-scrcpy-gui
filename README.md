@@ -253,7 +253,7 @@ On Android 10 and older, connect once by USB and choose *Switch to Wi-Fi* in the
 
 **Looking for a free Vysor alternative?** Phoneport is a free, open-source alternative to Vysor, AirDroid Cast, ApowerMirror and Phone Link, and a graphical front end for scrcpy with the same speed.
 
-<sub>Comparison based on publicly available information as of v1.2.0. Trademarks belong to their owners. Found a mistake? [Open an issue](https://github.com/manemaidinferno/phoneport-scrcpy-gui/issues).</sub>
+<sub>Comparison based on publicly available information as of v1.2.7. Trademarks belong to their owners. Found a mistake? [Open an issue](https://github.com/manemaidinferno/phoneport-scrcpy-gui/issues).</sub>
 
 ## Use cases
 
