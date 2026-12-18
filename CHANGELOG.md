@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Shared key-map profiles for popular games
 - Record and replay input on several devices
 
+## 1.3.1 — 18 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Wireless pairing handles hidden SSIDs
+- Screen recording keeps audio on long sessions
+
 ## 1.3.0 — 13 December 2026
 
 A maintenance release.
